@@ -86,7 +86,8 @@ Record:
 •	ON → Secure configuration 
 
 •	OFF → Potential public-access risk 
-<img width="808" height="405" alt="image" src="https://github.com/user-attachments/assets/93c6efbf-6753-4683-be50-b0754f1f7f33" />
+![Uploading image.png…]()
+
 
 
 
@@ -107,7 +108,8 @@ Security purpose
 
 Versioning helps recover previous versions of objects after accidental deletion or modification.
 
-<img width="802" height="407" alt="image" src="https://github.com/user-attachments/assets/2df25534-5f3c-45cb-803f-d881cc9e6529" />
+![Uploading image.png…]()
+
 
 
 
@@ -131,7 +133,8 @@ Security purpose
 
 Encryption protects stored data from unauthorized disclosure.
 
-<img width="797" height="351" alt="image" src="https://github.com/user-attachments/assets/9645a0f8-2dc3-46f4-8da5-5053e669fbc9" />
+<img width="787" height="372" alt="image" src="https://github.com/user-attachments/assets/a5fefee4-2294-41bd-8095-65abdbb11e28" />
+
 
 
 
@@ -154,7 +157,9 @@ Record:
 Note
 
 A missing bucket policy is not automatically a vulnerability. Access may be controlled through IAM and other AWS security mechanisms.
-<img width="793" height="402" alt="image" src="https://github.com/user-attachments/assets/3a2178b5-0202-4be0-b337-353123ad46a9" />
+<img width="796" height="377" alt="image" src="https://github.com/user-attachments/assets/da16ff5a-1bf9-411b-b59f-da7f7b86880b" />
+
+
 
 
 
