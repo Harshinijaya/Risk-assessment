@@ -86,7 +86,8 @@ Record:
 •	ON → Secure configuration 
 
 •	OFF → Potential public-access risk 
-![Uploading image.png…]()
+<img width="796" height="352" alt="image" src="https://github.com/user-attachments/assets/4369b9c2-48a8-485c-b96d-292561b66e2f" />
+
 
 
 
@@ -108,7 +109,8 @@ Security purpose
 
 Versioning helps recover previous versions of objects after accidental deletion or modification.
 
-![Uploading image.png…]()
+<img width="796" height="355" alt="image" src="https://github.com/user-attachments/assets/9fe83aac-e6f0-4047-b5fc-e18679f18b4c" />
+
 
 
 
