@@ -1,10 +1,10 @@
-# Risk-assessment
-# Risk-assessment
-**NAME : Shankar Narayana B**
 
-**REG.NO : 212225220093**
+# Risk-assessment
+**NAME : HARSHINI J**
 
-**DATE : 24/11/2026**
+**REG.NO : 212225040120**
+
+**DATE : 1/12/2026**
 
 
 **EXPERIMENT 5**
@@ -63,7 +63,9 @@ o	Bucket name
 o	AWS Region 
 
 o	Number/type of objects 
-<img width="1759" height="894" alt="image" src="https://github.com/user-attachments/assets/940c0d1f-0e21-4222-b03f-074ad49c731f" />
+<img width="808" height="353" alt="image" src="https://github.com/user-attachments/assets/0839f02e-fec3-4c6e-bb76-a820b6e0724b" />
+
+
 
 
 
@@ -84,8 +86,8 @@ Record:
 •	ON → Secure configuration 
 
 •	OFF → Potential public-access risk 
+<img width="808" height="405" alt="image" src="https://github.com/user-attachments/assets/93c6efbf-6753-4683-be50-b0754f1f7f33" />
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/3d0ace82-e3ef-41c2-bc52-31314c33bdc6" />
 
 
 
@@ -105,7 +107,7 @@ Security purpose
 
 Versioning helps recover previous versions of objects after accidental deletion or modification.
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d23a2e32-54d9-4e31-82fd-ec90038c8163" />
+<img width="802" height="407" alt="image" src="https://github.com/user-attachments/assets/2df25534-5f3c-45cb-803f-d881cc9e6529" />
 
 
 
@@ -129,7 +131,9 @@ Security purpose
 
 Encryption protects stored data from unauthorized disclosure.
 
-<img width="1920" height="1200" alt="4" src="https://github.com/user-attachments/assets/39c64738-a8e2-416c-95cd-44664a794c24" />
+<img width="797" height="351" alt="image" src="https://github.com/user-attachments/assets/9645a0f8-2dc3-46f4-8da5-5053e669fbc9" />
+
+
 
 
 
@@ -150,8 +154,9 @@ Record:
 Note
 
 A missing bucket policy is not automatically a vulnerability. Access may be controlled through IAM and other AWS security mechanisms.
+<img width="793" height="402" alt="image" src="https://github.com/user-attachments/assets/3a2178b5-0202-4be0-b337-353123ad46a9" />
 
-<img width="1920" height="1200" alt="5" src="https://github.com/user-attachments/assets/31be1f8f-d528-4eb8-b8db-cd60f22097f3" />
+
 
 
 Step 7: Check Object Ownership and ACL
@@ -171,7 +176,9 @@ This means:
 
 •	Access is controlled using policies. 
 
-<img width="1920" height="1200" alt="6" src="https://github.com/user-attachments/assets/ccd599f2-8429-48c0-82c7-0c070c114b5a" />
+<img width="796" height="412" alt="image" src="https://github.com/user-attachments/assets/ca220c96-676d-4deb-839b-3bebaeed2736" />
+
+
 
 
 Step 8: Check Server Access Logging
@@ -190,27 +197,11 @@ Security purpose
 
 Logging helps investigate suspicious or unauthorized access to the bucket.
 
-<img width="1920" height="1200" alt="7" src="https://github.com/user-attachments/assets/99fb24c9-45bd-4ef2-a636-7d28b150f42d" />
+<img width="797" height="405" alt="image" src="https://github.com/user-attachments/assets/05a59bfb-9797-4b8c-a697-c7d748d2eb6d" />
 
-**PART B — AWS RISK ASSESSMENT**
 
-After checking the S3 configuration, identify possible vulnerabilities and threats.
 
-**Risk Formula**
 
-Risk Score = Likelihood × Impact
-
-Use the following scale.
-
-**Likelihood**
-
-<img width="190" height="207" alt="image" src="https://github.com/user-attachments/assets/f04a085e-1253-44bd-8d58-115383ff5917" />
-
-**Sample AWS Risk Assessment**
-
-<img width="822" height="267" alt="image" src="https://github.com/user-attachments/assets/47a1498b-91f9-49fb-84cf-a6a17640ccc9" />
-
-<img width="806" height="312" alt="image" src="https://github.com/user-attachments/assets/c38037f7-66b5-4872-bb60-36289a0836b0" />
 
 
 
