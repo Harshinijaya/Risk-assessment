@@ -16,7 +16,7 @@ In the AWS search bar, type CloudTrail.
 Select AWS CloudTrail.
 Screenshot 1: AWS CloudTrail Dashboard
 
-<img width="1805" height="861" alt="image" src="https://github.com/user-attachments/assets/57720603-3d84-4c2e-9800-6328d4d71256" />
+
 
 Step 2: Open Event History
 In the CloudTrail navigation menu, select Event history.
