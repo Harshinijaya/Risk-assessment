@@ -15,6 +15,7 @@ Sign in using your AWS account.
 In the AWS search bar, type CloudTrail.
 Select AWS CloudTrail.
 Screenshot 1: AWS CloudTrail Dashboard
+<img width="1855" height="895" alt="image" src="https://github.com/user-attachments/assets/ecb28b40-8314-44cb-abda-d62069ec5ded" />
 
 
 
